@@ -225,23 +225,12 @@ const TarjetaPlayera = ({ color, onComprar }) => {
     }}>
       {/* Preview visual playera */}
       <div style={{
-        height: 220, background: `linear-gradient(135deg, ${selColor.hex}dd, ${selColor.hex}88)`,
+        height: 280, background: "#0a1520",
         display: "flex", alignItems: "center", justifyContent: "center",
         position: "relative", overflow: "hidden"
       }}>
-        <div style={{
-          position: "absolute", inset: 0,
-          background: "radial-gradient(circle at 30% 30%, rgba(255,255,255,0.08), transparent 60%)"
-        }} />
-        {/* Silueta de playera SVG */}
-        <svg width="120" height="130" viewBox="0 0 120 130" fill="none" style={{ filter: "drop-shadow(0 8px 20px rgba(0,0,0,0.4))" }}>
-          <path d="M20 20 L5 50 L30 55 L30 120 L90 120 L90 55 L115 50 L100 20 L80 30 C80 30 75 38 60 38 C45 38 40 30 40 30 Z"
-            fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.4)" strokeWidth="1.5" />
-          <text x="60" y="85" textAnchor="middle" fill="rgba(255,255,255,0.9)"
-            style={{ fontFamily: "serif", fontSize: 14, fontWeight: "bold" }}>MÉXICO</text>
-          <text x="60" y="100" textAnchor="middle" fill="rgba(255,255,255,0.6)"
-            style={{ fontFamily: "serif", fontSize: 10 }}>10</text>
-        </svg>
+        <img src={selColor.imagen} alt={`Jersey ${selColor.nombre}`}
+          style={{ width: "100%", height: "100%", objectFit: "cover", transition: "opacity 0.3s" }} />
         <div style={{
           position: "absolute", top: 12, right: 12,
           background: "rgba(201,168,76,0.9)", color: "#0d1b2a",
